@@ -4,9 +4,9 @@
 
 <sub>8-second loop. Click for the MP4 (1280×720, 2.7 MB); the GIF above is 640×360, 5.7 MB.</sub>
 
-*A night inside the Caretaker.* An interactive story, about three minutes long, made in three.js. It is inspired by Harlan Ellison's short story *I Have No Mouth, and I Must Scream* (1967).
-
 Five people are left. Something keeps them. Every night it rebuilds the world from what they remember, almost perfectly.
+
+*A night inside the Caretaker.* An interactive story, about three minutes long, made in three.js. It is inspired by Harlan Ellison's short story *I Have No Mouth, and I Must Scream* (1967).
 
 ## Play it
 
